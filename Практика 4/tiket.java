@@ -53,7 +53,7 @@ class SortedArray {
         Arrays.sort(values, 0, size);
     }
 
-    // Позиция первого элемента >= x.
+
     private int lowerBound(int x) {
         int left = 0;
         int right = size;
@@ -71,7 +71,7 @@ class SortedArray {
         return left;
     }
 
-    // Позиция первого элемента > x.
+
     private int upperBound(int x) {
         int left = 0;
         int right = size;
