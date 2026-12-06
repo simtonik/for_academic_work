@@ -20,20 +20,20 @@ public class Main {
 
     static long mergeSort(int[] array, int[] temporary, int left, int right) {
         if (right - left <= 1) {
-            return 0;
+            return 0; //тут
         }
 
         int middle = left + (right - left) / 2;
 
-        long inversions = mergeSort(array, temporary, left, middle);
-        inversions += mergeSort(array, temporary, middle, right);
+        long inversions = mergeSort(array, temporary, left, middle); //тут
+        inversions += mergeSort(array, temporary, middle, right);//тут
 
         int i = left;
         int j = middle;
         int k = left;
 
         while (i < middle && j < right) {
-            if (array[i] <= array[j]) {
+            if (array[i] <= array[j]) { //тут
                 temporary[k] = array[i];
                 i++;
             } else {
