@@ -27,7 +27,6 @@ public class UndoStack {
             throw new IllegalStateException("Стек заполнен");
         }
 
-        // top указывает на место для следующего элемента.
         elements[top] = command;
         top = (top + 1) % elements.length;
         size++;
