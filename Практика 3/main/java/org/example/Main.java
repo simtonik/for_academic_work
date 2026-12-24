@@ -53,7 +53,6 @@ public class Main {
             measure(4, "count_greater", "none_match", n, repeatedInput(array[n - 1], linearBatchSize),
                     target -> countGreater(array, target));
 
-            // Swap adjacent elements to introduce exactly one break in ascending order.
             int[] earlyBreak = withInversion(array, 0);
             int[] middleBreak = withInversion(array, (n - 1) / 2);
             measure(5, "check_sorted", "best", n, repeatedInput(0, FAST_BATCH_SIZE),
