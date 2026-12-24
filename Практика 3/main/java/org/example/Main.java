@@ -137,8 +137,6 @@ public class Main {
         for (int round = 0; round < WARMUP_ROUNDS; round++) {
             timeBatch(inputs, operation);
         }
-
-        // Each sample is the elapsed batch time divided by the number of calls.
         double[] samples = new double[MEASUREMENT_ROUNDS];
         double total = 0;
         for (int round = 0; round < MEASUREMENT_ROUNDS; round++) {
@@ -160,7 +158,6 @@ public class Main {
             checksum += operation.applyAsInt(input);
         }
         long elapsed = System.nanoTime() - start;
-        // Make the computed results observable outside the timed interval.
         resultSink = checksum;
         return elapsed;
     }
